@@ -6,8 +6,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/tailscale/sqlite/cgosqlite"
-	"github.com/tailscale/sqlite/sqliteh"
+	"github.com/tailscale/sqlitearmor/cgosqlite"
+	"github.com/tailscale/sqlitearmor/sqliteh"
 )
 
 // ensure LogCallback is convertible to cgosqlite.LogCallback

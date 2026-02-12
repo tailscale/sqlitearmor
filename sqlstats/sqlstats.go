@@ -15,7 +15,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/tailscale/sqlite/sqliteh"
+	"github.com/tailscale/sqlitearmor/sqliteh"
 )
 
 // Tracer implements sqlite.Tracer and collects query stats.

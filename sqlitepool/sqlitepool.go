@@ -9,8 +9,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/tailscale/sqlite/cgosqlite"
-	"github.com/tailscale/sqlite/sqliteh"
+	"github.com/tailscale/sqlitearmor/cgosqlite"
+	"github.com/tailscale/sqlitearmor/sqliteh"
 )
 
 // A Pool is a fixed-size pool of SQLite database connections.

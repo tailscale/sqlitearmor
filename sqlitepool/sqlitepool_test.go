@@ -7,8 +7,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/tailscale/sqlite/sqliteh"
-	"github.com/tailscale/sqlite/sqlstats"
+	"github.com/tailscale/sqlitearmor/sqliteh"
+	"github.com/tailscale/sqlitearmor/sqlstats"
 )
 
 func TestPool(t *testing.T) {

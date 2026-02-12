@@ -22,7 +22,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tailscale/sqlite/sqliteh"
+	"github.com/tailscale/sqlitearmor/sqliteh"
 )
 
 func TestOpenDB(t *testing.T) {

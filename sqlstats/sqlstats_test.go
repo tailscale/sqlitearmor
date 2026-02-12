@@ -12,7 +12,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tailscale/sqlite"
+	sqlite "github.com/tailscale/sqlitearmor"
 )
 
 func TestActiveTxs(t *testing.T) {
