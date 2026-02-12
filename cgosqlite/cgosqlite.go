@@ -43,6 +43,9 @@ package cgosqlite
 // Quiet bogus warnings (https://gcc.gnu.org/bugzilla/show_bug.cgi?id=115274)
 #cgo CFLAGS: -Wno-stringop-overread
 
+// Enable API armor.
+#cgo CFLAGS: -DSQLITE_ENABLE_API_ARMOR
+
 // libm is required by the FTS5 extension, on Linux.
 #cgo linux LDFLAGS: -lm
 
